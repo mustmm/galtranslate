@@ -138,6 +138,21 @@ python scripts/cli.py backups projects/<slug>
 - 所有补丁应用前均进行 SHA-256 校验并备份到 `_jgl_backup/`；工具不会静默联网改动本地游戏。
 - 请仅对自己有权处理或用于学习研究的游戏内容使用本工具；因译文质量或补丁造成的存档/文件问题，请先备份原游戏。
 
+## 免责声明
+
+使用、复制、修改或分发本项目（galtranslate）前，请仔细阅读本声明。**一旦使用或分发本项目，即视为已理解并同意以下内容**；如不同意，请立即停止使用并删除所有副本。
+
+1. **工具性质**：本项目是一套通用的文本提取、批量机器翻译与补丁打包辅助工具，不内置、不托管、也不分发任何游戏本体、汉化译文、汉化补丁、盗版资源，亦不包含激活、破解或绕过技术保护措施的功能。开源仓库不包含任何游戏文本、译文或 API Key。
+2. **用户责任**：使用者应自行确认其处理、复制、翻译或分发游戏文本及相关资源的行为符合所在地区法律法规、原游戏最终用户许可协议以及其他第三方权利。不得将本工具用于侵犯著作权、商标权、传播盗版、规避技术措施或其他违法、侵权用途。因使用者行为产生的任何法律责任与纠纷均由使用者自行承担，与本项目作者及贡献者无关。
+3. **第三方服务**：机器翻译由使用者自行配置的第三方模型服务（如 DeepSeek 或其他 OpenAI 兼容端点）提供。翻译结果的内容、准确性、可用性以及数据上传与隐私处理均受该服务条款约束；因 API 调用产生的费用、接口中断、限流或数据风险由使用者自行评估并承担。
+4. **补丁与备份风险**：对游戏文件的任何修改都存在导致游戏损坏、崩溃、存档不兼容或丢失的风险。请在使用前自行完整备份游戏目录、存档与配置。自动备份（`_jgl_backup/`）仅为辅助功能，不构成对备份完整性、可恢复性或适用性的保证。因强行覆盖、未备份、操作失误或补丁本身引发的问题，作者及贡献者不承担责任。
+5. **无关联声明**：所有游戏名称、商标、标识、角色与文本的版权均归其各自权利人所有。本项目与任何游戏开发商、发行商无关联，未获其赞助、认可或授权。文中提及的第三方开源项目归各自作者所有，本项目不对其内容、许可或行为负责。
+6. **责任限制**：在适用法律允许的最大范围内，本项目作者及贡献者对使用或无法使用本工具而产生的任何直接、间接、附带、特殊、惩罚性或后果性损害（包括但不限于数据丢失、文件损坏、设备故障、利润或商誉损失、API 费用、第三方索赔）不承担任何责任，无论是否已被告知此类损害的可能性。
+7. **无担保**：本软件按「现状」（AS IS）提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性与不侵权担保。完整许可条款见 [LICENSE](LICENSE)。
+8. **声明解释**：本声明不改变、也不限制 MIT 许可证已明确授予的权利；若本声明与适用法律存在冲突，以适用法律为准。作者保留对本声明及项目文档的更新权利。
+
+**English summary**: galtranslate is a general-purpose localization helper. It ships no game assets, translations, patches, or keys, and is provided “AS IS” without warranty of any kind. You are responsible for ensuring that your use complies with applicable laws and the rights of game publishers and authors. Third-party translation services, API costs, data handling, and any game file or save damage are your responsibility. The authors and contributors are not liable for any direct or indirect damages arising from use of this software, to the maximum extent permitted by law. This project is not affiliated with or endorsed by any game developer or publisher.
+
 ## 目录结构
 
 ```
