@@ -1,0 +1,4 @@
+requests>=2.28
+rubymarshal>=1.2.10
+# 可选（仅 LiveMaker 探测脚本使用，主程序暂未接入）:
+# pylivemaker>=1.2.1

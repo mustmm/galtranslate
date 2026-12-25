@@ -1,0 +1,28 @@
+# 本地项目数据（含游戏原文/译文/补丁与 API Key）
+projects/
+research/
+tools/
+scripts/uniq.py
+scripts/peek_rgssad.py
+scripts/probe_xp.py
+scripts/probe_xp2.py
+scripts/inspect_game.py
+scripts/inspect_patch.py
+scripts/inspect_units.py
+scripts/test_patch_roundtrip.py
+scripts/count_text.py
+scripts/smoke_ui.py
+
+# 运行时与构建产物
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+_jgl_backup/
+settings.json
